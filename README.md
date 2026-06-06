@@ -1,4 +1,4 @@
-Story AI
+# PromptStory AI
 
 AI Powered Story Generator using Prompt Engineering and Generative AI.
 
@@ -6,12 +6,18 @@ AI Powered Story Generator using Prompt Engineering and Generative AI.
 - Multiple Genres
 - Hindi/Hinglish Support
 - Story Continuation
-- AI Image
-- Voice Narration
+- Plot Twist
+- AI Voice Narration
 - PDF Download
+- AI Movie Poster
 
-## Tech Stack
+## Technologies Used
 - Python
 - Streamlit
 - Groq API
-- Llama 3
+- Llama 3.1
+- FPDF
+- gTTS
+
+## Live Demo
+[https://prompt-story-ai.streamlit.app/](https://prompt-story-ai.streamlit.app/)
